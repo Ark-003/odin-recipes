@@ -3,6 +3,7 @@ body {
     padding: 0px 400px;
     font-family: Verdana, sans-serif;
     box-sizing: border-box;
+    margin: 0;
 }
 
 h1,
@@ -16,10 +17,12 @@ h1 {
     background-color: #8c2f39;
     color: #fff;
     font-size: 3rem;
+    margin: 0;
 }
 
 p {
-    font-size: 2rem;
+    margin-top: 4rem;
+    font-size: large;
 }
 
 ul {
@@ -34,7 +37,6 @@ a {
     color: #d62828;
 }
 
-
 li {
     border: #f77f00 solid thick;
     padding: 16px 32px;
@@ -48,7 +50,6 @@ li {
     margin-bottom: 12rem;
     border: #ffb400 solid thick;
 }
-
 
 
 footer {
