@@ -25,12 +25,28 @@ body {
 }
 
 button {
-    border: #f77f00 solid thick;
-    padding: 16px 32px;
-    margin: 0 10px;
+    border: #f77f00 solid 3px;
+    padding: 16px 48px;
+    margin: 0 16px;
     font-size: 24px;
     border-radius: 32px;
     font-weight: bold;
+}
+
+p,
+h1,
+h2 {
+    padding: 0 6rem;
+}
+
+h3 {
+    padding: 0 6em;
+    margin: 32px 0px 8px;
+}
+
+ul,
+ol {
+    padding: 0 10rem;
 }
 
 h1 {
@@ -39,11 +55,18 @@ h1 {
     font-size: 48px;
 }
 
+li {
+    padding: 6px 0px 8px;
+}
+
 h2 {
+    margin: 32px 0px 8px;
     font-size: 32px;
 }
 
-p {
+p,
+ul,
+ol {
     font-size: 16px;
     text-align: justify;
 }
@@ -62,11 +85,26 @@ img {
     margin: 0 auto;
 }
 
-/* footer {
-    position: absolute;
-    bottom: 2%;
-    left: 0;
-    width: 100%;
+footer {
+    background-color: #8c2f39;
+    text-align: center;
+    padding: 16px;
+    margin-top: 48px;
     font-size: large;
+    color: #f8f1f1;
+}
+
+.footer {
     font-weight: bold;
-} */
+}
+
+a {
+    text-decoration: none;
+    color: #f77f00;
+}
+
+.note {
+    font-weight: bolder;
+    font-size: large;
+    padding-left: 6em;
+}
